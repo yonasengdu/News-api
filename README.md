@@ -1,7 +1,5 @@
 # News API
 
-A production-ready RESTful News API built with Node.js, TypeScript, Express, Prisma (PostgreSQL), BullMQ (Redis), and Zod.
-
 ## Tech Stack
 
 | Concern | Choice |
@@ -66,17 +64,6 @@ Modular layered architecture with Repository + Service pattern:
    npm run build
    npm start
    ```
-
-## Environment Variables
-
-| Variable | Description | Default |
-|----------|-------------|---------|
-| `DATABASE_URL` | PostgreSQL connection string | `postgresql://user:password@localhost:5432/newsapi` |
-| `REDIS_URL` | Redis connection string | `redis://localhost:6379` |
-| `JWT_SECRET` | Secret key for JWT signing | `your-secret-key` |
-| `JWT_EXPIRATION` | JWT token expiration | `24h` |
-| `PORT` | Server port | `3000` |
-| `NODE_ENV` | Environment | `development` |
 
 ## API Endpoints
 
